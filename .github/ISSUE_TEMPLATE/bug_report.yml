@@ -1,0 +1,64 @@
+name: Bug report
+description: Something in the mod doesn't work as it should
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please search the [open issues](https://github.com/stickemup/yippee-ki-yay/issues) first in case it's already known.
+  - type: input
+    id: version
+    attributes:
+      label: Mod version
+      description: |
+        The exact version. It's at the top of `logs/latest.log` in the line that lists the loaded mods (for example `yippeekiyay 0.0.9`), or in the jar's file name.
+      placeholder: "0.0.9"
+    validations:
+      required: true
+  - type: input
+    id: minecraft
+    attributes:
+      label: Minecraft and Fabric Loader versions
+      placeholder: "Minecraft 26.3, Fabric Loader 0.20.1"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you saw, and what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen
+      description: The steps that lead to it, as exactly as you can. Screenshots help a lot.
+      placeholder: |
+        1. Put down a well
+        2. Hire a homesteader
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: log
+    attributes:
+      label: Log
+      description: |
+        Upload `logs/latest.log` (or the crash report from `crash-reports/`) to [mclo.gs](https://mclo.gs) and paste the link here. Please don't paste the log straight into the issue: logs can contain your computer's user name and folder paths, which mclo.gs hides.
+      placeholder: "https://mclo.gs/..."
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods
+      description: Other mods you have installed, if any. A modpack name is fine.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      options:
+        - Single player
+        - Multiplayer server
+        - Both
+    validations:
+      required: true

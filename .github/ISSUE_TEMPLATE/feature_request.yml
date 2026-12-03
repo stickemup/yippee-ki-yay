@@ -1,0 +1,25 @@
+name: Feature request
+description: An idea for something new, or a change to something that's there
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideas are welcome! Please search the [existing issues](https://github.com/stickemup/yippee-ki-yay/issues?q=is%3Aissue) first, and add a thumbs-up there if someone has suggested it already.
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What would you like to see?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: What would it add to your town? What's missing or annoying today?
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: Sketches, screenshots, examples from the Old West or from other games.
