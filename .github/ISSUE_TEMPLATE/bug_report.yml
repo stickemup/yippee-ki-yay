@@ -19,7 +19,7 @@ body:
     id: minecraft
     attributes:
       label: Minecraft and Fabric Loader versions
-      placeholder: "Minecraft 26.3, Fabric Loader 0.20.1"
+      placeholder: "Minecraft 26.4.1, Fabric Loader 0.20.1"
     validations:
       required: true
   - type: textarea

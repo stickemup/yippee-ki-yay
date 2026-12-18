@@ -16,6 +16,6 @@ Put down a well and a town grows up around it. Build rooms and claim them with d
 
 ## About this repository
 
-This repository holds the guide, the changelog and the issue tracker. The mod's source code isn't published.
+This repository holds the guide, the changelog and the issue tracker.
 
 Yippee Ki Yay © StickEmUp. All rights reserved.
